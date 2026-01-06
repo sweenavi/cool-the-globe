@@ -149,7 +149,7 @@ function sendEmail($to, $subject, $message) {
         $mail->Port = 465;
 
         //Recipients
-        $mail->setFrom('vsabale15847@gmail.com', 'Cool The Globe Community');
+        $mail->setFrom('*******@gmail.com', 'Cool The Globe Community');
         $mail->addAddress($to);
 
         //Content
@@ -396,3 +396,4 @@ document.getElementById('alert_login').addEventListener('click', function(event)
 </body>
 
 </html>
+
