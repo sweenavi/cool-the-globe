@@ -143,8 +143,8 @@ function sendEmail($to, $subject, $message) {
         $mail->isSMTP();
         $mail->Host = 'smtp.gmail.com';
         $mail->SMTPAuth = true;
-        $mail->Username = 'vsabale15847@gmail.com'; // Your email
-        $mail->Password = 'trnwcxyjpcxmyhkq';     // Your password
+        $mail->Username = '*****@gmail.com'; // Your email
+        $mail->Password = '************';     // Your password
         $mail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;
         $mail->Port = 465;
 
@@ -394,4 +394,5 @@ document.getElementById('alert_login').addEventListener('click', function(event)
 </script>
 
 </body>
+
 </html>
